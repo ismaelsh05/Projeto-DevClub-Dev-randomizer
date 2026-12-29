@@ -116,7 +116,6 @@ div {
     flex-direction: row;
 }
 
-
 @media screen and (max-width: 580px) {
     button {
         width: 58%;
